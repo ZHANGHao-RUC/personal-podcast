@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 27 Nov 2026 23:10:48 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:33:52 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -145,6 +145,15 @@
       <guid isPermaLink="false">2026-11-08</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-08.mp3" length="10206381" type="audio/mpeg"/>
       <itunes:duration>638</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>黑五线上花掉一百三十一亿美元创纪录，欧佩克+今晚定明年产量｜《个人播客》11月29日</title>
+      <description>黑色星期五美国线上消费一百三十一亿美元，超预期创纪录；欧佩克+今晚开会定二零二七年产量框架；谷歌想向SpaceX租更多算力；亚马逊CTO五大预测；软银一个月跌三分之一，十一月金银比特币同跌。</description>
+      <pubDate>Sat, 28 Nov 2026 23:33:52 +0000</pubDate>
+      <guid isPermaLink="false">2026-11-29</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-29.mp3" length="4992429" type="audio/mpeg"/>
+      <itunes:duration>624</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
