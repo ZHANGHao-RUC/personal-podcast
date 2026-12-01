@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:46:02 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:19:02 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -82,6 +82,15 @@
       <guid isPermaLink="false">2026-11-10</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-10.mp3" length="4546029" type="audio/mpeg"/>
       <itunes:duration>568</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Anthropic据报破解抗量子加密，特斯拉与SpaceX合并逼近｜《个人播客》12月1日</title>
+      <description>本期要点：Anthropic据报发现破解抗量子加密标准ML-KEM的量子算法，CEO阿莫迪同时宣布推迟下一代模型训练至少六周；《华尔街日报》称特斯拉与SpaceX合并逼近，合计约三点四万亿美元；美股十一月收官，标普跌百分之三点一，为二零零八年以来最差十一月。</description>
+      <pubDate>Tue, 01 Dec 2026 00:19:02 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-01</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-01.mp3" length="4794093" type="audio/mpeg"/>
+      <itunes:duration>599</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
