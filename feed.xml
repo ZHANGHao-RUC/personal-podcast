@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:19:02 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:23:01 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -82,6 +82,15 @@
       <guid isPermaLink="false">2026-11-10</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-10.mp3" length="4546029" type="audio/mpeg"/>
       <itunes:duration>568</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>油价暴涨、美债收益率重回百分之五，黄仁勋国会作证否认泄密｜《个人播客》12月2日</title>
+      <description>本期要点：霍尔木兹油轮遇袭推高油价近百分之五，十年期美债收益率重回百分之五上方；黄仁勋闭门作证否认泄密；AWS发布智能体护栏与开源模型；网络星期一线上消费一百五十六亿美元创纪录。</description>
+      <pubDate>Tue, 01 Dec 2026 23:23:01 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-02</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-02.mp3" length="6004845" type="audio/mpeg"/>
+      <itunes:duration>751</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
