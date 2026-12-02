@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:23:01 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:35:43 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -46,6 +46,15 @@
       <guid isPermaLink="false">2026-11-05-2026-11-04</guid>
       <enclosure url="https://muse.ai/podcasts/media/1306220589251005/1c187e44-2c3a-464c-83e3-b9c8f7ea1c3a/ep-97d2c3d8-3e41-411a-8b4e-2e5d819d4c45.mp3" length="3453349" type="audio/mpeg"/>
       <itunes:duration>431</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>巴菲特逝世享年九十六岁，英伟达听证余波拖累芯片股｜《个人播客》12月3日</title>
+      <description>本期要点：巴菲特12月1日逝世，享年96岁，伯克希尔接班已完成，股价微涨；黄仁勋12小时闭门作证后英伟达跌百分之三点一六，今晚参议院公开听证；GTC发布轨道数据中心，OpenAI模型攻破英国最难网络靶场；道指七连涨，Salesforce与Snowflake财报冰火两重天。</description>
+      <pubDate>Wed, 02 Dec 2026 23:35:43 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-03.mp3" length="5323437" type="audio/mpeg"/>
+      <itunes:duration>665</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
