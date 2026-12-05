@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:17:04 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:12:20 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -244,6 +244,15 @@
       <guid isPermaLink="false">openai125117-2026-11-07</guid>
       <enclosure url="https://muse.ai/podcasts/media/1306220589251005/1c187e44-2c3a-464c-83e3-b9c8f7ea1c3a/ep-fabc9852-657d-46e7-b285-e724ee9ceba0.mp3" length="3260581" type="audio/mpeg"/>
       <itunes:duration>407</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>比特币周末跌破四万一，英伟达内控重大缺陷｜《个人播客》12月6日</title>
+      <description>周末比特币跌破四万一千美元，创二零二四年一月以来新低；英伟达迟交季报并披露内控重大缺陷；OpenAI内部备忘录换北极星、欧盟拟查两大实验室、台积电亚利桑那五厂动工。</description>
+      <pubDate>Sat, 05 Dec 2026 23:12:20 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-06</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-06.mp3" length="5684013" type="audio/mpeg"/>
+      <itunes:duration>710</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
