@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:12:20 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:16:05 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -190,6 +190,15 @@
       <guid isPermaLink="false">2026-11-08</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-08.mp3" length="10206381" type="audio/mpeg"/>
       <itunes:duration>638</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>比特币周日反弹百分之十五，英伟达发股留人｜《个人播客》12月7日</title>
+      <description>本期要点：比特币周日从四万零八百美元低点反弹约百分之十五，OpenAI与Anthropic联合声明称加密缺陷无直接威胁；英伟达发两年归属股票留人；本周美联储议息、CPI与博通财报齐至。</description>
+      <pubDate>Sun, 06 Dec 2026 23:16:05 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-07</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-07.mp3" length="4791789" type="audio/mpeg"/>
+      <itunes:duration>599</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
