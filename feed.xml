@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:16:05 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:20:52 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -289,6 +289,15 @@
       <guid isPermaLink="false">2026-11-09</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-09.mp3" length="6802269" type="audio/mpeg"/>
       <itunes:duration>514</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>特斯拉与SpaceX合并告吹暴跌百分之十，英伟达再跌、博通财报周三定音｜《个人播客》12月8日</title>
+      <description>本期要点：特斯拉与SpaceX因估值谈不拢终止合并，特斯拉暴跌百分之十点三六；英伟达再跌百分之五点七二，三家大行下调目标价；Anthropic CEO谈全球AI暂停，股价跌约百分之六；美联储今日开始议息，周三公布决议；深度观察：AI增长故事正在接受需求、能力与治理三重审计。</description>
+      <pubDate>Mon, 07 Dec 2026 23:20:52 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-08</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-08.mp3" length="4978797" type="audio/mpeg"/>
+      <itunes:duration>622</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
