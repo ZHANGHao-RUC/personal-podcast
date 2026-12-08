@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:20:52 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:11:16 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -91,6 +91,15 @@
       <guid isPermaLink="false">2026-11-10</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-10.mp3" length="4546029" type="audio/mpeg"/>
       <itunes:duration>568</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>超级星期三：美联储今晚定调，英伟达季报最后期限，博通财报定音｜《个人播客》12月9日</title>
+      <description>昨夜美股止跌反弹但分化剧烈：微软涨近百分之四领涨软件股，英伟达五连跌。今天四重考验同日落地：美联储议息决议、英伟达迟交季报最后期限、博通盘后财报、SpaceX近八亿股解禁。Anthropic禁止用Claude破解加密，A股借C919大单普涨。</description>
+      <pubDate>Tue, 08 Dec 2026 23:11:16 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-09</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-09.mp3" length="5952813" type="audio/mpeg"/>
+      <itunes:duration>744</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
