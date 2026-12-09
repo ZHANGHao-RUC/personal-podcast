@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:11:16 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:21:59 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -37,6 +37,15 @@
       <guid isPermaLink="false">2026-11-12</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-12.mp3" length="3855789" type="audio/mpeg"/>
       <itunes:duration>482</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>美联储再加息并预告明年两次，英伟达压线交季报、博通AI收入翻两倍半｜《个人播客》12月10日</title>
+      <description>昨夜美联储加息二十五个基点并预告明年再加两次，美股先跌后平；英伟达压线交出季报，黄仁勋降薪至一美元；博通AI芯片收入翻两倍半；美光暴涨百分之十一点一，微软跌近百分之四。今晚美国十一月CPI公布。</description>
+      <pubDate>Wed, 09 Dec 2026 23:21:59 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-10</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-10.mp3" length="5980845" type="audio/mpeg"/>
+      <itunes:duration>748</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
