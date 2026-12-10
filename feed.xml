@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:21:59 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:15:04 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -154,6 +154,15 @@
       <guid isPermaLink="false">2026-11-13</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-13.mp3" length="5021805" type="audio/mpeg"/>
       <itunes:duration>628</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>美股遭遇年内第三惨一天：道指跌一千五百八十六点，英伟达跌回黄仁勋复职前｜《个人播客》12月11日</title>
+      <description>昨夜美股暴跌：道指跌百分之三点一三，标普距修正仅一步之遥，导火索是Nscale暂停四百四十六亿美元数据中心；CPI符合预期也未能止跌；黄仁勋在国会道歉并改推只租不卖，英伟达跌百分之五点四六；博通逆势涨近百分之二；霍利提案暂停新建AI数据中心；谷歌Gemini企业智能体全球上线。</description>
+      <pubDate>Thu, 10 Dec 2026 23:15:04 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-11</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-11.mp3" length="5115885" type="audio/mpeg"/>
+      <itunes:duration>639</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
