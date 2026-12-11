@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:15:04 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:10:07 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -379,6 +379,15 @@
       <guid isPermaLink="false">2026-11-14</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-14.mp3" length="4737837" type="audio/mpeg"/>
       <itunes:duration>592</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Anthropic主动踩刹车、油价跌百分之六、芯片反弹难掩周跌｜《个人播客》12月12日</title>
+      <description>Anthropic上调自动化AI研发风险评级至“不确定”，下一代模型预训练推迟至明年一月；中东降温预期令油价跌约百分之六；昨夜纳指涨百分之一点零九、博通涨百分之八点七二，但三大指数周线全跌；KBRA预计未来三年AI债务发行一点九万亿美元。</description>
+      <pubDate>Fri, 11 Dec 2026 23:10:07 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-12</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-12.mp3" length="3936429" type="audio/mpeg"/>
+      <itunes:duration>492</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
