@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:10:07 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:13:13 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -253,6 +253,15 @@
       <guid isPermaLink="false">2026-11-15</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-15.mp3" length="4946157" type="audio/mpeg"/>
       <itunes:duration>618</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>MiniMax把最强模型锁进内测，Anthropic周一迎研报与指数双考，银行股陷熊市｜《个人播客》12月13日</title>
+      <description>MiniMax内部模型MIM开启小范围内测，公开版M4限制部分前沿能力；Anthropic周一迎承销商首批研报与罗素指数生效；五家中国大模型公司布局机器人大脑；美国银行股进入熊市，Strategy比特币浮亏约百分之三十七；甲骨文周一盘后财报，期权定价约百分之十五波动。</description>
+      <pubDate>Sat, 12 Dec 2026 23:13:13 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-13</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-13.mp3" length="3878445" type="audio/mpeg"/>
+      <itunes:duration>485</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
