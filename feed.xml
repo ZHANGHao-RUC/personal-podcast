@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:13:13 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:06:26 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -208,6 +208,15 @@
       <guid isPermaLink="false">2026-11-16</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-16.mp3" length="4836141" type="audio/mpeg"/>
       <itunes:duration>604</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>OpenAI宣称攻克黎曼猜想扩展版，华为昇腾破百万颗、营收冲万亿｜《个人播客》12月14日</title>
+      <description>OpenAI发布十二篇数学手稿，宣称证明扩展黎曼猜想，形式化证明已通过两名外部数学家的机器核验；华为昇腾芯片出货破一百万颗，全年营收有望首破一万亿元；DeepSeek被曝以二千五百亿美元估值筹备上海上市；英伟达改卖为租，美国拟对开源模型下载实名登记。</description>
+      <pubDate>Sun, 13 Dec 2026 23:06:26 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-14</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-14.mp3" length="3485805" type="audio/mpeg"/>
+      <itunes:duration>436</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
