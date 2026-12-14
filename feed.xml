@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:06:26 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:05:19 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -325,6 +325,15 @@
       <guid isPermaLink="false">2026-11-17</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-17.mp3" length="4608045" type="audio/mpeg"/>
       <itunes:duration>576</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>甲骨文营收大超预期却烧掉二百四十四亿美元，DeepSeek明牌昇腾联合训练｜《个人播客》12月15日</title>
+      <description>甲骨文第二财季营收增长百分之三十八至二百二十一亿美元，自由现金流却为负二百四十四亿美元；DeepSeek新版模型首次披露由英伟达与华为昇腾联合训练；Anthropic迎二十家券商买入评级与三亿零三百万股解禁。</description>
+      <pubDate>Mon, 14 Dec 2026 23:05:19 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-15</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-15.mp3" length="4627245" type="audio/mpeg"/>
+      <itunes:duration>578</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
