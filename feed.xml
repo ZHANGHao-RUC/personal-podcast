@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:05:19 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:07:52 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -82,6 +82,15 @@
       <guid isPermaLink="false">2026-11-18</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-18.mp3" length="4681965" type="audio/mpeg"/>
       <itunes:duration>585</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>英伟达停供合规芯片、核心通胀再超预期，道指纳指年内转跌｜《个人播客》12月16日</title>
+      <description>据路透社，英伟达暂停向中国交付四款合规AI芯片，逾三百五十亿美元订单悬空；美国核心PPI环比涨百分之零点四，一月加息概率升至约百分之八十三；道指与纳指年内转跌；OpenAI推出Skydive，国行Apple智能接入千问。</description>
+      <pubDate>Tue, 15 Dec 2026 23:07:52 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-16</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-16.mp3" length="3904365" type="audio/mpeg"/>
+      <itunes:duration>488</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
