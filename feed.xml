@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:07:52 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:09:27 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -28,6 +28,15 @@
       <guid isPermaLink="false">2026-11-19</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-19.mp3" length="3832749" type="audio/mpeg"/>
       <itunes:duration>479</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>特朗普据报愿向中国多卖芯片，三星得州投资升至一千三百三十亿美元｜《个人播客》12月17日</title>
+      <description>新华社称特朗普愿向中国出口更多芯片，白宫尚未发布自己的纪要；三星把得州投资上限升至一千三百三十亿美元；谷歌因儿童AI付十亿美元和解；昨夜芯片股领涨美股反弹，美联储官员警告AI融资风险。</description>
+      <pubDate>Wed, 16 Dec 2026 23:09:27 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-17.mp3" length="4031277" type="audio/mpeg"/>
+      <itunes:duration>504</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
