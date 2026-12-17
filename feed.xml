@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:09:27 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:18:38 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -163,6 +163,15 @@
       <guid isPermaLink="false">2026-11-20</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-20.mp3" length="3812781" type="audio/mpeg"/>
       <itunes:duration>477</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>卢特尼克为黄仁勋背书英伟达暴涨百分之十一点八，美光营收翻四倍多盘后却跌｜《个人播客》12月18日</title>
+      <description>美国商务部长卢特尼克在参议院称不认为黄仁勋危害国家安全，英伟达单日大涨；美光季度营收六百三十六亿美元创纪录，盘后却回落；深度观察：Anthropic拟借一百七十亿美元买英伟达芯片，循环融资走到哪一步。</description>
+      <pubDate>Thu, 17 Dec 2026 23:18:38 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-18</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-18.mp3" length="4131693" type="audio/mpeg"/>
+      <itunes:duration>516</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
