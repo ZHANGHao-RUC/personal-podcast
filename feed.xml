@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:18:38 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:17:07 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -424,6 +424,15 @@
       <guid isPermaLink="false">2026-11-21</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-21.mp3" length="4363821" type="audio/mpeg"/>
       <itunes:duration>545</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Anthropic入纳指前暴涨百分之十二点八，美光逆势跌百分之六点二｜《个人播客》12月19日</title>
+      <description>Anthropic周一纳入纳斯达克一百指数，指数基金预计买入约一百八十七亿美元，股价单日大涨；美光因出口管制与中国需求警告逆势下跌。日本央行加息至三十一年新高，美国拟给受限芯片装“定位变砖”开关。</description>
+      <pubDate>Fri, 18 Dec 2026 23:17:07 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-19</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-19.mp3" length="4599213" type="audio/mpeg"/>
+      <itunes:duration>575</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
