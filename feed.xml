@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:17:07 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:04:58 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -280,6 +280,15 @@
       <guid isPermaLink="false">2026-11-22</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-22.mp3" length="4681197" type="audio/mpeg"/>
       <itunes:duration>585</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Elad Gil《AI 在 2027 年的十倍加速》完整转述</title>
+      <description>硅谷投资人 Elad Gil 2026-12-17 长文 AI 10X acceleration in 2027 的逐节完整中文转述：能力指数增长与扩散线性之间的两个鸿沟、99%/1%/0.0001%、智能体集群、三十年安全债、弱 RSI、生物制药与生物黑客、AI 品味等。原文：https://x.com/eladgil/status/2133665154470683001</description>
+      <pubDate>Sat, 19 Dec 2026 13:04:58 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-19-elad-gil</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-19-elad-gil.mp3" length="7475565" type="audio/mpeg"/>
+      <itunes:duration>934</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
