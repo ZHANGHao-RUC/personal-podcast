@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:07:26 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:23:05 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -226,6 +226,15 @@
       <guid isPermaLink="false">2026-11-23</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-23.mp3" length="4905837" type="audio/mpeg"/>
       <itunes:duration>613</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>参议院连夜通过芯片管制，霍尔木兹油轮火情未证实｜《个人播客》12月21日</title>
+      <description>美国参议院一致通过一揽子芯片出口管制，众议院周一表决；伊朗称四艘油轮在霍尔木兹起火，尚无独立证实，布伦特原油周五收在九十美元上方；汇丰禁止第三方AI智能体操作客户账户。</description>
+      <pubDate>Sun, 20 Dec 2026 23:23:05 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-21</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-21.mp3" length="3771309" type="audio/mpeg"/>
+      <itunes:duration>471</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
