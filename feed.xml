@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:23:05 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:10:09 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -370,6 +370,15 @@
       <guid isPermaLink="false">2026-11-24</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-24.mp3" length="5201901" type="audio/mpeg"/>
       <itunes:duration>650</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>众议院三百三十一比零通过芯片管制，Claude 5.6 同价发布｜《个人播客》12月22日</title>
+      <description>美国众议院以三百三十一比零通过芯片出口管制法案，送交总统签署；Anthropic发布Claude Opus 5.6与Sonnet 5.6，价格不变、护栏收紧；OpenAI暂停内部模型EIM1；昨夜美股四连涨，Anthropic入纳指一百首日跌百分之四点二。</description>
+      <pubDate>Mon, 21 Dec 2026 23:10:09 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-22</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-22.mp3" length="4157805" type="audio/mpeg"/>
+      <itunes:duration>520</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
