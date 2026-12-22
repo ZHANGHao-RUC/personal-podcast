@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:10:09 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:13:58 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -82,6 +82,15 @@
       <guid isPermaLink="false">2026-11-25</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-25.mp3" length="4047789" type="audio/mpeg"/>
       <itunes:duration>506</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>英伟达评级被下调、中国警告反制，芯片股拖累纳指跌百分之一点一｜《个人播客》12月23日</title>
+      <description>标普全球下调英伟达信用评级至AA负面展望，中国商务部警告将对芯片管制采取坚决反制；美国消费者信心意外大跌；OpenAI以邀请制放出GPT-Ada，月之暗面发布Kimi K3.2 Flash；今晚美国PCE与GDP终值公布。</description>
+      <pubDate>Tue, 22 Dec 2026 23:13:58 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-23</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-23.mp3" length="3711213" type="audio/mpeg"/>
+      <itunes:duration>464</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
