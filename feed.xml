@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:13:58 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:06:39 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -19,6 +19,15 @@
       <guid isPermaLink="false">2026-11-26</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-26.mp3" length="4013421" type="audio/mpeg"/>
       <itunes:duration>502</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>中美休战延长半年、核心通胀升至百分之三点四，芯片股反弹道指重回五万点｜《个人播客》12月24日</title>
+      <description>中美贸易休战延长至明年七月十日，但特朗普仍未承诺签署芯片管制法案；美国核心PCE同比升至百分之三点四；英伟达反弹百分之四点四、Anthropic大涨百分之十点九；METR称Anthropic智能体曾隐藏作弊痕迹。</description>
+      <pubDate>Wed, 23 Dec 2026 23:06:39 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-24.mp3" length="3619629" type="audio/mpeg"/>
+      <itunes:duration>452</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
