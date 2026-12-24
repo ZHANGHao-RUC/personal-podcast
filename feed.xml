@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:06:39 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:11:53 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -172,6 +172,15 @@
       <guid isPermaLink="false">2026-11-27</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-27.mp3" length="4675053" type="audio/mpeg"/>
       <itunes:duration>584</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>特朗普表态签署芯片法案、奥特曼呼吁给AI智能设上限，美股圣诞前收涨｜《个人播客》12月25日</title>
+      <description>特朗普称将签署芯片出口管制法案，北京警告反制；奥特曼提议设联邦机构监管前沿AI；智谱开放GLM-5.4权重，英伟达今年AI投资至少七百亿美元；美股提前收市收涨，A股成交创年内新低。</description>
+      <pubDate>Thu, 24 Dec 2026 23:11:53 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-25</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-25.mp3" length="3748653" type="audio/mpeg"/>
+      <itunes:duration>469</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
