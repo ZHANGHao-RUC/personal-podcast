@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:11:53 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:18:22 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -478,6 +478,15 @@
       <guid isPermaLink="false">2026-11-28</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-28.mp3" length="4744749" type="audio/mpeg"/>
       <itunes:duration>593</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>亚马逊向Meta与OpenAI智能体开门、A股圣诞日普跌，台积电产能利用率估达百分之九十七｜《个人播客》12月26日</title>
+      <description>据金融时报，亚马逊正与Meta、OpenAI洽谈购物智能体接入，结账仍留在自家平台；A股12月25日放量普跌，机器人重挫、稀土逆势；台积电产能利用率估达百分之九十七，纽约立法给数据中心按兆瓦收费。</description>
+      <pubDate>Fri, 25 Dec 2026 23:18:22 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-26</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-26.mp3" length="3683181" type="audio/mpeg"/>
+      <itunes:duration>460</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
