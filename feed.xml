@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:18:22 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:25:19 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -307,6 +307,15 @@
       <guid isPermaLink="false">2026-11-29</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-29.mp3" length="4992429" type="audio/mpeg"/>
       <itunes:duration>624</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>央行首提资本市场稳市机制、芯片法案签署期限倒数，中国移动五百三十亿元智算公司落地｜《个人播客》12月27日</title>
+      <description>央行四季度例会通稿首写完善资本市场稳市机制并点名存款准备金率，证监会称加力发挥国家队作用；芯片管制法案仍待签署、一月一日到期；中国移动成立注册资本五百三十亿元的智算公司，特斯拉四季度交付预期分化。</description>
+      <pubDate>Sat, 26 Dec 2026 23:25:19 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-27</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-27.mp3" length="4519149" type="audio/mpeg"/>
+      <itunes:duration>565</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
