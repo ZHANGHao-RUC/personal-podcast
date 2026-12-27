@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:25:19 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:21:28 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -244,6 +244,15 @@
       <guid isPermaLink="false">2026-11-30</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-11-30.mp3" length="4791213" type="audio/mpeg"/>
       <itunes:duration>599</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>工业利润增速放缓、电子行业利润翻倍，霍尔木兹油轮遇袭给新年最后一周添变数｜《个人播客》12月28日</title>
+      <description>中国十一月规模以上工业企业利润同比增长百分之四点九，电子行业前十一个月利润翻倍、汽车降近三成；霍尔木兹海峡一艘油轮周日被不明投射物击中；SK海力士提前量产HBM4E，蚂蚁开源Ling-3.3-flash，美股进入二零二六年最后四个交易日。</description>
+      <pubDate>Sun, 27 Dec 2026 23:21:28 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-28</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-28.mp3" length="3790317" type="audio/mpeg"/>
+      <itunes:duration>474</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
