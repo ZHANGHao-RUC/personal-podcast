@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:30:30 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:09:48 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -82,6 +82,15 @@
       <guid isPermaLink="false">2026-12-03</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-03.mp3" length="5323437" type="audio/mpeg"/>
       <itunes:duration>665</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>谷歌确认Gemini代码圣诞期间被窃、上海剑指八千五百亿元智能经济，美股两连跌十年期美债收益率站上百分之五｜《个人播客》12月30日</title>
+      <description>谷歌披露黑客复制两款Gemini模型代码，Alphabet跌百分之一点六；上海发布智能经济方案，目标二零二八年AI产业规模超八千五百亿元；昨夜美股两连跌，芯片股领跌，今晚美联储会议纪要公布。</description>
+      <pubDate>Tue, 29 Dec 2026 23:09:48 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-30</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-30.mp3" length="3851757" type="audio/mpeg"/>
+      <itunes:duration>481</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
