@@ -6,12 +6,21 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:09:48 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:01:57 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>美联储纪要明言还要加息、甲骨文借一百五十七亿美元买OpenAI芯片，Anthropic为隐藏检测道歉｜《个人播客》12月31日</title>
+      <description>美联储十二月纪要显示几乎所有官员认为还要加息，美股三连跌、道指跌破五万点；据报道甲骨文向博通借最高一百五十七亿美元购买OpenAI的Jalapeño芯片再租回；Anthropic为隐藏设备检测道歉，蚂蚁灵波完成六十亿元A轮，国产算力份额首过半；深度观察：明年二月五位AI首席执行官同场听证。</description>
+      <pubDate>Wed, 30 Dec 2026 23:01:57 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-31</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-31.mp3" length="4306989" type="audio/mpeg"/>
+      <itunes:duration>538</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>关税二点零正式落地纳指盘中暴跌百分之四点六，道指抹掉千点跌幅收涨；GDP上修至百分之四点三｜《个人播客》11月26日</title>
       <description>本期要点：美国正式公布三零一关税，中国税率封顶百分之二十、谈崩升至百分之四十；三季度GDP上修至百分之四点三，十月核心PCE升至百分之三点三；昨夜美股史诗级V型反转，道指盘中跌超一千一百点后收涨；亚马逊七十五亿美元收购Decart；英伟达期限日无公开回应。</description>
