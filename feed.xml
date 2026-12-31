@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:01:57 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:01:30 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -181,6 +181,15 @@
       <guid isPermaLink="false">2026-12-01</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-01.mp3" length="4794093" type="audio/mpeg"/>
       <itunes:duration>599</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>美股四连跌收官二零二六、芯片管制与铜关税同日生效，A股收官普涨｜《个人播客》1月1日</title>
+      <description>美股四连跌收官2026，标普全年涨百分之六点一四为2022年以来最弱；美国芯片出口管制与精炼铜百分之十五关税同日生效；中国制造业PMI四十九点五，A股收官普涨；深度观察：2027年AI以规则开局。</description>
+      <pubDate>Thu, 31 Dec 2026 23:01:30 +0000</pubDate>
+      <guid isPermaLink="false">2027-01-01</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2027-01-01.mp3" length="4043565" type="audio/mpeg"/>
+      <itunes:duration>505</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
