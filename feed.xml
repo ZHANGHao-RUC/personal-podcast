@@ -6,7 +6,7 @@
     <atom:link href="https://zhanghao-ruc.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻与财经播报：AI 产业、美股市场与宏观政策，主编精选、核实后播报。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:01:30 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:02:57 -0000</lastBuildDate>
     <itunes:image href="https://zhanghao-ruc.github.io/personal-podcast/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
@@ -586,6 +586,15 @@
       <guid isPermaLink="false">2026-12-05</guid>
       <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2026-12-05.mp3" length="5736429" type="audio/mpeg"/>
       <itunes:duration>717</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>芯片法生效时点起争议、北京被曝分级回应，Claude对话标题外送两年半｜《个人播客》1月2日</title>
+      <description>芯片出口管制法案生效时点出现一月一日与一月二日之争，据彭博社采访的顾问称北京将分级回应；Anthropic承认Claude对话标题被误送反欺诈厂商两年半；深度观察：路透社文件显示中国晶圆厂对外国设备维修的依赖，才是管制的真正卡点。</description>
+      <pubDate>Fri, 01 Jan 2027 23:02:57 +0000</pubDate>
+      <guid isPermaLink="false">2027-01-02</guid>
+      <enclosure url="https://zhanghao-ruc.github.io/personal-podcast/episodes/2027-01-02.mp3" length="3829869" type="audio/mpeg"/>
+      <itunes:duration>479</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
